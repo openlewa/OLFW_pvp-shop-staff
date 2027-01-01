@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-shop-staff'
+author 'openlewa'
 description 'Static shop clerk peds for stores'
 version '1.0.0'
 
